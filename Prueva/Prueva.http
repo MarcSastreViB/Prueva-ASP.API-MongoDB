@@ -1,0 +1,6 @@
+@Prueva_HostAddress = http://localhost:5240
+
+GET {{Prueva_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
